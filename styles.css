@@ -1,0 +1,160 @@
+.number    {
+    width: calc(25% - 5px); /*Adjust width for 4 buttons per row with spacing*/
+    height: 50px;
+    font-size: 1.5em;
+    margin-bottom: 5px;
+    border: 1px dashed blueviolet;
+    border-radius: 50%;
+    background-color: #666;
+    color: white;
+    cursor: pointer;    
+}
+
+.operator    {
+    width: calc(25% - 5px); /*Adjust width for 4 buttons per row with spacing*/
+    height: 50px;
+    font-size: 1.5em;
+    text-align: center;
+    margin-bottom: 5px;
+    border: 1px dashed blueviolet;
+    border-radius: 50%;
+    background-color: #4ec22b;
+    color: white;
+    cursor: pointer;    
+}
+
+.clearBtn    {
+    width: calc(25% - 5px); /*Adjust width for 4 buttons per row with spacing*/
+    height: 50px;
+    font-size: 1.5em;
+    text-align: center;
+    margin-bottom: 5px;
+    border: 1px dashed blueviolet;
+    border-radius: 50%;
+    background-color: #4ec22b;
+    color: white;
+    cursor: pointer;    
+}
+
+.equalsBtn    {
+    width: calc(25% - 5px); /*Adjust width for 4 buttons per row with spacing*/
+    height: 50px;
+    font-size: 1.5em;
+    text-align: center;
+    margin-bottom: 5px;
+    border: 1px dashed blueviolet;
+    border-radius: 50%;
+    background-color: #4ec22b;
+    color: white;
+    cursor: pointer;    
+}
+
+#display    {
+    background-color: #333;
+    width: 150px;
+    height: 50px;
+    font-size: 2em;
+    text-align: right;
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+
+.button-container   {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    border: 1px solid red;
+    background-color: rgb(131, 130, 128);
+    width: 300px;
+    height: 400px;
+}
+
+.calculator-container   {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+
+    padding: 20px;
+    gap: 10px;
+    
+    border: 2px solid blue;
+    border-radius: 10px;
+    width: 300px;
+    height: 500px;
+    background-color: rgb(169, 169, 255);
+    padding: 10px;
+    margin: 50px auto;   /*Center the calculator*/
+}
+
+.posNegBtn    {
+    width: calc(25% - 5px); /*Adjust width for 4 buttons per row with spacing*/
+    height: 50px;
+    font-size: 1.5em;
+    text-align: center;
+    margin-bottom: 5px;
+    border: 1px dashed blueviolet;
+    border-radius: 50%;
+    background-color: #4ec22b;
+    color: white;
+    cursor: pointer;    
+}
+
+.percentBtn    {
+    width: calc(25% - 5px); /*Adjust width for 4 buttons per row with spacing*/
+    height: 50px;
+    font-size: 1.5em;
+    text-align: center;
+    margin-bottom: 5px;
+    border: 1px dashed blueviolet;
+    border-radius: 50%;
+    background-color: #4ec22b;
+    color: white;
+    cursor: pointer;    
+}
+
+.decimalBtn    {
+    width: calc(25% - 5px); /*Adjust width for 4 buttons per row with spacing*/
+    height: 50px;
+    font-size: 1.5em;
+    text-align: center;
+    margin-bottom: 5px;
+    border: 1px dashed blueviolet;
+    border-radius: 50%;
+    background-color: #4ec22b;
+    color: white;
+    cursor: pointer;    
+}
+
+
+h1  {
+    text-align: center;
+    font-size: 24px;
+    color: blue;
+}
+
+body    {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: flex-start;
+
+    /*background-color: #f0f0f0;
+
+    font-family: "Arial", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+
+    border: 1px solid #ccc;;
+    border-radius: 8px;*/
+
+}
